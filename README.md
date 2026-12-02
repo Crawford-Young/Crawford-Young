@@ -20,8 +20,6 @@
 
 ---
 
-### Top Languages
-
 <p align="center">
   <img src="./assets/languages.svg" alt="Top languages in repos pushed in the last 12 months" />
 </p>
@@ -42,6 +40,10 @@
   <img src="./assets/badges/vitest.svg" alt="Vitest" />
   <img src="./assets/badges/playwright.svg" alt="Playwright" />
   <img src="./assets/badges/vercel.svg" alt="Vercel" />
+</p>
+
+<p align="center">
+  <b>Data</b>&nbsp;
   <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
   <img src="./assets/badges/mongodb.svg" alt="MongoDB" />
 </p>

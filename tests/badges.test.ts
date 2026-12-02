@@ -37,7 +37,7 @@ describe("textColorFor", () => {
 describe("BADGES", () => {
   const files = BADGES.map((b) => b.file);
 
-  it("defines the link badges plus the four stack groups, uniquely named", () => {
+  it("defines the link badges plus the five stack groups, uniquely named", () => {
     expect(files).toEqual([
       "linkedin.svg",
       "portfolio.svg",
