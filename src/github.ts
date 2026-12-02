@@ -4,7 +4,7 @@ const API_URL = "https://api.github.com/graphql";
 export const LOGIN = "Crawford-Young";
 const TOP_LANGUAGES = 6;
 const LANGUAGE_WINDOW_DAYS = 365;
-const DAY_MS = 86_400_000;
+export const DAY_MS = 86_400_000;
 
 /** Markup, styling, notebooks and build/shell glue — they say little about what the code is written in. */
 export const EXCLUDED_LANGUAGES: ReadonlySet<string> = new Set([
@@ -20,7 +20,8 @@ export const EXCLUDED_LANGUAGES: ReadonlySet<string> = new Set([
 ]);
 
 export interface LanguageRepo {
-  readonly pushedAt: string;
+  /** Null only for a repo GitHub has never recorded a push for. */
+  readonly pushedAt: string | null;
   readonly languages: {
     readonly edges: ReadonlyArray<{
       readonly size: number;
@@ -88,7 +89,7 @@ export function summarizeLanguages(
 ): LanguageSlice[] {
   const totals = new Map<string, { color: string | null; size: number }>();
   for (const repo of repos) {
-    if (repo.pushedAt < sinceIso) continue;
+    if (repo.pushedAt === null || repo.pushedAt < sinceIso) continue;
     for (const { size, node } of repo.languages.edges) {
       if (EXCLUDED_LANGUAGES.has(node.name)) continue;
       const prev = totals.get(node.name);

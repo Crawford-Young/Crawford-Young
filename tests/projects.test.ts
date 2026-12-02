@@ -12,7 +12,7 @@ import {
 
 const NOW = new Date("2026-12-02T12:00:00Z");
 
-function repo(name: string, pushedAt: string, extra: Partial<Repo> = {}): Repo {
+function repo(name: string, pushedAt: string | null, extra: Partial<Repo> = {}): Repo {
   return {
     name,
     url: `https://github.com/Crawford-Young/${name}`,
@@ -78,6 +78,7 @@ describe("partitionProjects", () => {
     repo("archived-but-fresh", "2026-12-01T00:00:00Z", { isArchived: true }),
     repo("older-stale", "2025-01-01T00:00:00Z"),
     repo("edge", "2026-10-03T12:00:00Z"),
+    repo("never-pushed", null),
   ];
   const { current, other } = partitionProjects(repos, {}, NOW);
 
@@ -85,7 +86,7 @@ describe("partitionProjects", () => {
     expect(current.map((r) => r.name)).toEqual(["newest", "recent", "edge"]);
   });
   it("puts everything older or archived under other projects, most recent first", () => {
-    expect(other.map((r) => r.name)).toEqual(["archived-but-fresh", "stale", "older-stale"]);
+    expect(other.map((r) => r.name)).toEqual(["archived-but-fresh", "stale", "older-stale", "never-pushed"]);
   });
   it("never lists the profile repo", () => {
     expect([...current, ...other].map((r) => r.name)).not.toContain("Crawford-Young");
@@ -120,6 +121,13 @@ describe("renderProjectTable", () => {
     );
     expect(md).toContain("| x \\| y z |");
   });
+  it("keeps link syntax intact for odd names and URLs", () => {
+    const md = renderProjectTable(
+      [{ name: "a [b]", url: "https://x/a b", homepage: "https://h/(c)", description: "d", stack: ["s"] }],
+      "none",
+    );
+    expect(md).toContain("| [a \\[b\\]](https://x/a%20b) · [live](https://h/%28c%29) |");
+  });
   it("renders the empty message when there are no rows", () => {
     expect(renderProjectTable([], "Nothing here.")).toBe("_Nothing here._");
   });
@@ -134,6 +142,25 @@ describe("replaceBlock", () => {
   });
   it("throws when a marker is missing", () => {
     expect(() => replaceBlock("<!-- k -->", "k", "x")).toThrow(/markers/);
+  });
+  it("throws when the opener appears twice instead of leaving a stale second block", () => {
+    expect(() => replaceBlock("<!-- k -->\na\n<!-- /k -->\n<!-- k -->\nb\n<!-- /k -->", "k", "x")).toThrow(
+      /more than one/,
+    );
+  });
+  it("ignores a closer that sits before the opener", () => {
+    expect(replaceBlock("<!-- /k -->\n<!-- k -->\nold\n<!-- /k -->", "k", "new")).toBe(
+      "<!-- /k -->\n<!-- k -->\nnew\n<!-- /k -->",
+    );
+  });
+  it("stays stable when generated content tries to carry a marker", () => {
+    const content = renderProjectTable(
+      [{ name: "x", url: "u", homepage: null, description: "a <!-- /k --> b", stack: [] }],
+      "none",
+    );
+    const once = replaceBlock("<!-- k -->\n<!-- /k -->", "k", content);
+    expect(replaceBlock(once, "k", content)).toBe(once);
+    expect(once).not.toContain("a <!--");
   });
 });
 
