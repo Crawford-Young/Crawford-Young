@@ -1,14 +1,13 @@
-import type { CalendarDay } from "./calendar.js";
-import type { LanguageSlice, OverviewData } from "./cards.js";
+import type { LanguageSlice } from "./cards.js";
 
 const API_URL = "https://api.github.com/graphql";
-const LOGIN = "Crawford-Young";
+export const LOGIN = "Crawford-Young";
 const TOP_LANGUAGES = 6;
 const LANGUAGE_WINDOW_DAYS = 365;
 const DAY_MS = 86_400_000;
 
 /** Markup, styling, notebooks and build/shell glue — they say little about what the code is written in. */
-const EXCLUDED_LANGUAGES: ReadonlySet<string> = new Set([
+export const EXCLUDED_LANGUAGES: ReadonlySet<string> = new Set([
   "Jupyter Notebook",
   "HTML",
   "CSS",
@@ -30,42 +29,29 @@ export interface LanguageRepo {
   };
 }
 
-export interface ContributionsCollection {
-  readonly totalCommitContributions: number;
-  readonly totalPullRequestContributions: number;
-  readonly totalIssueContributions: number;
-  readonly totalRepositoriesWithContributedCommits: number;
-  readonly contributionCalendar: {
-    readonly totalContributions: number;
-    readonly weeks: ReadonlyArray<{
-      readonly contributionDays: ReadonlyArray<{ readonly date: string; readonly contributionCount: number }>;
-    }>;
-  };
+/** One public, owned, non-fork repo: what the languages card and the project tables read. */
+export interface Repo extends LanguageRepo {
+  readonly name: string;
+  readonly url: string;
+  readonly homepageUrl: string | null;
+  readonly description: string | null;
+  readonly isArchived: boolean;
 }
 
 interface ProfileQuery {
-  readonly user: {
-    readonly contributionsCollection: ContributionsCollection;
-    readonly repositories: { readonly nodes: readonly LanguageRepo[] };
-  };
+  readonly user: { readonly repositories: { readonly nodes: readonly Repo[] } };
 }
 
-/** Public data only, so the Action's own GITHUB_TOKEN can read it. The default
- *  contributionsCollection window is the last year, matching the profile calendar. */
+/** Public data only, so the Action's own GITHUB_TOKEN can read it. */
 const PROFILE_QUERY = `query($login: String!) {
   user(login: $login) {
-    contributionsCollection {
-      totalCommitContributions
-      totalPullRequestContributions
-      totalIssueContributions
-      totalRepositoriesWithContributedCommits
-      contributionCalendar {
-        totalContributions
-        weeks { contributionDays { date contributionCount } }
-      }
-    }
     repositories(ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false, first: 100, orderBy: { field: PUSHED_AT, direction: DESC }) {
       nodes {
+        name
+        url
+        homepageUrl
+        description
+        isArchived
         pushedAt
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges { size node { name color } }
@@ -115,33 +101,13 @@ export function summarizeLanguages(
     .slice(0, top);
 }
 
-/** Commits only: private (restricted) activity is already inside the contributions total. */
-export function toOverview(c: ContributionsCollection): OverviewData {
-  return {
-    contributions: c.contributionCalendar.totalContributions,
-    commits: c.totalCommitContributions,
-    pullRequests: c.totalPullRequestContributions,
-    issues: c.totalIssueContributions,
-    repositories: c.totalRepositoriesWithContributedCommits,
-  };
-}
-
 export interface GithubData {
-  readonly days: readonly CalendarDay[];
-  readonly overview: OverviewData;
+  readonly repos: readonly Repo[];
   readonly languages: readonly LanguageSlice[];
 }
 
 export async function fetchGithubData(token: string, now: Date = new Date()): Promise<GithubData> {
-  const { contributionsCollection: col, repositories } = (
-    await gql<ProfileQuery>(token, PROFILE_QUERY, { login: LOGIN })
-  ).user;
+  const repos = (await gql<ProfileQuery>(token, PROFILE_QUERY, { login: LOGIN })).user.repositories.nodes;
   const since = new Date(now.getTime() - LANGUAGE_WINDOW_DAYS * DAY_MS).toISOString();
-  return {
-    days: col.contributionCalendar.weeks.flatMap((w) =>
-      w.contributionDays.map((d) => ({ date: d.date, count: d.contributionCount })),
-    ),
-    overview: toOverview(col),
-    languages: summarizeLanguages(repositories.nodes, since),
-  };
+  return { repos, languages: summarizeLanguages(repos, since) };
 }

@@ -49,6 +49,8 @@ describe("BADGES", () => {
       "vitest.svg",
       "playwright.svg",
       "vercel.svg",
+      "postgresql.svg",
+      "mongodb.svg",
       "expo.svg",
       "react-native.svg",
       "tauri.svg",
@@ -56,10 +58,7 @@ describe("BADGES", () => {
       "godot.svg",
       "gdscript.svg",
       "claude.svg",
-      "python.svg",
       "nodejs.svg",
-      "mongodb.svg",
-      "git.svg",
     ]);
     expect(new Set(files).size).toBe(files.length);
   });

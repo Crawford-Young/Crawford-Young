@@ -1,37 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { cardFrame, escapeXml, fmtInt, fmtNum, palette } from "../src/theme.js";
+import { cardFrame, escapeXml, palette } from "../src/theme.js";
 
 describe("escapeXml", () => {
   it("escapes XML special characters", () => {
     expect(escapeXml(`<a & "b">'`)).toBe("&lt;a &amp; &quot;b&quot;&gt;&apos;");
-  });
-});
-
-describe("fmtNum", () => {
-  it("passes small numbers through", () => {
-    expect(fmtNum(999)).toBe("999");
-  });
-  it("abbreviates thousands to one decimal", () => {
-    expect(fmtNum(1234)).toBe("1.2k");
-    expect(fmtNum(12_345)).toBe("12.3k");
-  });
-  it("abbreviates millions", () => {
-    expect(fmtNum(2_500_000)).toBe("2.5M");
-  });
-  it("abbreviates billions", () => {
-    expect(fmtNum(2_993_900_000)).toBe("3.0B");
-    expect(fmtNum(1_000_000_000)).toBe("1.0B");
-  });
-  it("promotes to the next unit when rounding would print 1000.0", () => {
-    expect(fmtNum(999_999)).toBe("1.0M");
-    expect(fmtNum(999_999_999)).toBe("1.0B");
-  });
-});
-
-describe("fmtInt", () => {
-  it("groups thousands with commas", () => {
-    expect(fmtInt(1801)).toBe("1,801");
-    expect(fmtInt(42)).toBe("42");
   });
 });
 

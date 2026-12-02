@@ -1,16 +1,14 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { BADGES, renderBadge } from "./badges.js";
-import { layoutHeatmap } from "./calendar.js";
-import { renderClaudeCard, renderHeatmapCard, renderLanguagesCard, renderOverviewCard } from "./cards.js";
-import type { UsageByDate } from "./claude.js";
-import { claudeWindowEnd, toClaudeDays } from "./claude.js";
+import { renderLanguagesCard } from "./cards.js";
 import { fetchGithubData } from "./github.js";
+import { parseOverrides, partitionProjects, renderReadme } from "./projects.js";
 
 const ASSETS = "assets";
 const BADGES_DIR = join(ASSETS, "badges");
-const USAGE_FILE = join("data", "claude-usage.json");
-const CLAUDE_CARD_DAYS = 30;
+const README = "README.md";
+const OVERRIDES_FILE = join("data", "projects.json");
 
 // The Action's own GITHUB_TOKEN: every query is public profile data, so no PAT to expire.
 const token = process.env["GITHUB_TOKEN"];
@@ -23,19 +21,12 @@ const now = new Date();
 const data = await fetchGithubData(token, now);
 mkdirSync(BADGES_DIR, { recursive: true });
 
-writeFileSync(join(ASSETS, "heatmap.svg"), renderHeatmapCard(layoutHeatmap(data.days)));
-writeFileSync(join(ASSETS, "overview.svg"), renderOverviewCard(data.overview));
 writeFileSync(join(ASSETS, "languages.svg"), renderLanguagesCard(data.languages));
-
-if (existsSync(USAGE_FILE)) {
-  const usage = JSON.parse(readFileSync(USAGE_FILE, "utf8")) as UsageByDate;
-  const days = toClaudeDays(usage, CLAUDE_CARD_DAYS, claudeWindowEnd(now));
-  writeFileSync(join(ASSETS, "claude.svg"), renderClaudeCard(days));
-} else {
-  console.warn(`${USAGE_FILE} missing — skipping claude.svg`);
-}
-
 for (const badge of BADGES) {
   writeFileSync(join(BADGES_DIR, badge.file), renderBadge(badge));
 }
-console.log("assets written");
+
+const overrides = parseOverrides(JSON.parse(readFileSync(OVERRIDES_FILE, "utf8")));
+const lists = partitionProjects(data.repos, overrides, now);
+writeFileSync(README, renderReadme(readFileSync(README, "utf8"), lists));
+console.log(`assets written; README: ${lists.current.length} current, ${lists.other.length} other`);

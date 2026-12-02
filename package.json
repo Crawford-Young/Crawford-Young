@@ -5,7 +5,6 @@
   "packageManager": "pnpm@10.34.7",
   "scripts": {
     "generate": "tsx src/generate.ts",
-    "export-claude": "tsx src/export-claude.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

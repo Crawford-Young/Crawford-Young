@@ -2,12 +2,11 @@ import {
   type SimpleIcon,
   siClaude,
   siExpo,
-  siGit,
   siGodotengine,
   siMongodb,
   siNextdotjs,
   siNodedotjs,
-  siPython,
+  siPostgresql,
   siRadixui,
   siReact,
   siRust,
@@ -82,7 +81,8 @@ function textOnly(file: string, label: string, color: string): Badge {
 const PLAYWRIGHT_GREEN = "#2ead33";
 const GDSCRIPT_BLUE = "#355570";
 
-/** Order = README order: links, then Web · Apps · Games · AI + tools. */
+/** Order = README order: links, then Web · Apps · Games · AI + tools. Stack badges cover what the
+ *  listed projects (data/projects.json) use, and nothing else. */
 export const BADGES: readonly Badge[] = [
   { file: "linkedin.svg", label: "LinkedIn — Crawford Young", color: "#0a66c2", textColor: WHITE, iconPath: LINKEDIN_PATH },
   { file: "portfolio.svg", label: "Portfolio — crawfordyoung.dev", color: "#6e40c9", textColor: WHITE, iconPath: siVercel.path },
@@ -95,6 +95,8 @@ export const BADGES: readonly Badge[] = [
   brand("vitest.svg", "Vitest", siVitest),
   textOnly("playwright.svg", "Playwright", PLAYWRIGHT_GREEN),
   brand("vercel.svg", "Vercel", siVercel),
+  brand("postgresql.svg", "PostgreSQL", siPostgresql),
+  brand("mongodb.svg", "MongoDB", siMongodb),
   // Apps
   brand("expo.svg", "Expo", siExpo),
   brand("react-native.svg", "React Native", siReact),
@@ -105,8 +107,5 @@ export const BADGES: readonly Badge[] = [
   textOnly("gdscript.svg", "GDScript", GDSCRIPT_BLUE),
   // AI + tools
   brand("claude.svg", "Claude", siClaude),
-  brand("python.svg", "Python", siPython),
   brand("nodejs.svg", "Node.js", siNodedotjs),
-  brand("mongodb.svg", "MongoDB", siMongodb),
-  brand("git.svg", "Git", siGit),
 ];
