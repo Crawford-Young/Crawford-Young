@@ -81,7 +81,7 @@ function textOnly(file: string, label: string, color: string): Badge {
 const PLAYWRIGHT_GREEN = "#2ead33";
 const GDSCRIPT_BLUE = "#355570";
 
-/** Order = README order: links, then Web · Apps · Games · AI + tools. Stack badges cover what the
+/** Order = README order: links, then Web · Data · Apps · Games · AI + tools. Stack badges cover what the
  *  listed projects (data/projects.json) use, and nothing else. */
 export const BADGES: readonly Badge[] = [
   { file: "linkedin.svg", label: "LinkedIn — Crawford Young", color: "#0a66c2", textColor: WHITE, iconPath: LINKEDIN_PATH },
@@ -95,6 +95,7 @@ export const BADGES: readonly Badge[] = [
   brand("vitest.svg", "Vitest", siVitest),
   textOnly("playwright.svg", "Playwright", PLAYWRIGHT_GREEN),
   brand("vercel.svg", "Vercel", siVercel),
+  // Data
   brand("postgresql.svg", "PostgreSQL", siPostgresql),
   brand("mongodb.svg", "MongoDB", siMongodb),
   // Apps
