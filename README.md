@@ -20,22 +20,13 @@
 
 ---
 
-### GitHub Stats
+### Top Languages
 
 <p align="center">
-  <img src="./assets/heatmap.svg" alt="Contribution heatmap for the last year" />
-</p>
-
-<p align="center">
-  <img src="./assets/overview.svg" alt="Last 12 months: contributions, commits, pull requests, issues, active repositories" />
   <img src="./assets/languages.svg" alt="Top languages in repos pushed in the last 12 months" />
 </p>
 
-<p align="center">
-  <img src="./assets/claude.svg" alt="Claude Code token usage over the last 30 days" />
-</p>
-
-<sub align="center">All cards generated daily by <a href="./src">our own code</a> — no third-party image services.</sub>
+<sub align="center">Card, badges and project lists generated daily by <a href="./src">our own code</a> — no third-party image services.</sub>
 
 ---
 
@@ -51,6 +42,8 @@
   <img src="./assets/badges/vitest.svg" alt="Vitest" />
   <img src="./assets/badges/playwright.svg" alt="Playwright" />
   <img src="./assets/badges/vercel.svg" alt="Vercel" />
+  <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
+  <img src="./assets/badges/mongodb.svg" alt="MongoDB" />
 </p>
 
 <p align="center">
@@ -70,33 +63,34 @@
 <p align="center">
   <b>AI + tools</b>&nbsp;
   <img src="./assets/badges/claude.svg" alt="Claude" />
-  <img src="./assets/badges/python.svg" alt="Python" />
   <img src="./assets/badges/nodejs.svg" alt="Node.js" />
-  <img src="./assets/badges/mongodb.svg" alt="MongoDB" />
-  <img src="./assets/badges/git.svg" alt="Git" />
 </p>
 
 ---
 
 ### Currently Working On
 
+<!-- projects:current -->
 | Project | What | Stack |
 |---|---|---|
-| [strate](https://github.com/Crawford-Young/strate) | Desktop app for watching and steering Claude Code agents live | Rust · Tauri · TypeScript |
-| [@crawfordyoung/ui](https://github.com/Crawford-Young/component-library) · [live](https://ui.crawfordyoung.dev) | React component library | Radix UI · Tailwind CSS · CVA |
+| [Cybond](https://github.com/Crawford-Young/scheduling-advisor) · [live](https://cybond.crawfordyoung.dev) | Week-planning calendar with an AI assistant | Next.js · Postgres · Drizzle |
 | [claude-config](https://github.com/Crawford-Young/claude-config) | Personal Claude Code harness: skills, hooks, agent orchestration | Node.js |
+| [Portfolio Website](https://github.com/Crawford-Young/portfolio-website) · [live](https://crawfordyoung.dev) | Personal portfolio at crawfordyoung.dev | Next.js |
+| [CarsickYak site](https://github.com/Crawford-Young/carsickyak-site) · [live](https://carsickyak.crawfordyoung.dev) | CarsickYak hub: live Twitch status, YouTube feeds | Next.js |
+| [Creator Coach](https://github.com/Crawford-Young/creator-coach) · [live](https://creator-coach.crawfordyoung.dev) | AI creator coaching companion | Next.js · MongoDB |
+| [Instrument Tuner](https://github.com/Crawford-Young/InstrumentTuner) · [live](https://music.crawfordyoung.dev) | Browser chromatic tuner, metronome and tempo duel | Next.js |
+| [@crawfordyoung/ui](https://github.com/Crawford-Young/component-library) · [live](https://ui.crawfordyoung.dev) | React component library | Radix UI · Tailwind CSS · CVA |
 | [Dog Eat Dog](https://github.com/Crawford-Young/dog-eat-dog) | Cozy office game — a chibi dog climbs the corporate ladder | Godot 4 · GDScript |
 | [What Is Dark](https://github.com/Crawford-Young/what-is-dark) | First-person parkour with Source-style movement | Godot 4 · GDScript |
+| [strate](https://github.com/Crawford-Young/strate) | Desktop app for watching Claude Code agents work live (read-only) | Rust · Tauri · TypeScript |
+| [edge-deck](https://github.com/Crawford-Young/edge-deck) | Fullscreen touch app for a 2560×720 display | Tauri v2 · React · TypeScript |
 | [MetroDuel](https://github.com/Crawford-Young/metroduel) | iOS rhythm-battle game | Expo · React Native |
-| [Creator Coach](https://github.com/Crawford-Young/creator-coach) · [live](https://creator-coach.crawfordyoung.dev) | AI creator coaching companion | Next.js · MongoDB |
-| [CarsickYak site](https://github.com/Crawford-Young/carsickyak-site) · [live](https://carsickyak.crawfordyoung.dev) | CarsickYak hub: live Twitch status, YouTube feeds | Next.js |
+<!-- /projects:current -->
 
 ---
 
 ### Other Projects
 
-| Project | Description |
-|---|---|
-| [Instrument Tuner](https://github.com/Crawford-Young/InstrumentTuner) · [live](https://music.crawfordyoung.dev) | Browser chromatic tuner, metronome and tempo duel |
-| [Portfolio Website](https://github.com/Crawford-Young/portfolio-website) · [live](https://crawfordyoung.dev) | Personal portfolio at crawfordyoung.dev |
-| [Cybond](https://github.com/Crawford-Young/scheduling-advisor) | AI scheduling assistant (archived) |
+<!-- projects:other -->
+_None yet._
+<!-- /projects:other -->

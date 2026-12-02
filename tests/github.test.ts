@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { summarizeLanguages, toOverview, type LanguageRepo } from "../src/github.js";
+import { summarizeLanguages, type LanguageRepo } from "../src/github.js";
 
 function repo(pushedAt: string, langs: ReadonlyArray<readonly [string, number]>): LanguageRepo {
   return {
@@ -54,19 +54,5 @@ describe("summarizeLanguages", () => {
     expect(out).toHaveLength(6);
     expect(out[0]).toEqual({ name: "GGGGGGG", color: "#700000", size: 70 });
     expect(out.map((l) => l.name)).not.toContain("A");
-  });
-});
-
-describe("toOverview", () => {
-  it("reports commit contributions only, leaving private activity to the contributions total", () => {
-    expect(
-      toOverview({
-        totalCommitContributions: 799,
-        totalPullRequestContributions: 304,
-        totalIssueContributions: 139,
-        totalRepositoriesWithContributedCommits: 15,
-        contributionCalendar: { totalContributions: 1801, weeks: [] },
-      }),
-    ).toEqual({ contributions: 1801, commits: 799, pullRequests: 304, issues: 139, repositories: 15 });
   });
 });

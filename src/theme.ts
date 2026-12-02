@@ -14,11 +14,6 @@ export const palette = {
 export const FONT = `-apple-system, 'Segoe UI', system-ui, sans-serif`;
 
 const CARD_RADIUS = 8;
-const UNITS: ReadonlyArray<readonly [number, string]> = [
-  [1_000_000_000, "B"],
-  [1_000_000, "M"],
-  [1_000, "k"],
-];
 
 export function escapeXml(s: string): string {
   const map: Record<string, string> = {
@@ -29,20 +24,6 @@ export function escapeXml(s: string): string {
     "'": "&apos;",
   };
   return s.replace(/[<>&"']/g, (c) => map[c] ?? c);
-}
-
-/** Compact one-decimal form (1.2k, 3.0B); promotes 999_999 to 1.0M rather than printing 1000.0k. */
-export function fmtNum(n: number): string {
-  const idx = UNITS.findIndex(([size]) => n >= size);
-  if (idx === -1) return String(n);
-  const [size, suffix] = UNITS[idx]!;
-  const larger = UNITS[idx - 1];
-  if (larger && (n / size).toFixed(1) === "1000.0") return `${(n / larger[0]).toFixed(1)}${larger[1]}`;
-  return `${(n / size).toFixed(1)}${suffix}`;
-}
-
-export function fmtInt(n: number): string {
-  return n.toLocaleString("en-US");
 }
 
 export function cardFrame(width: number, height: number, title: string, body: string): string {

@@ -1,0 +1,148 @@
+{
+  "_note": "Not recorded from the API (this session could not list repos). Names from the README; pushedAt = each default branch's HEAD commit date on 2026-12-02 via git; homepage, description, archive state and languages unknown, left empty.",
+  "repos": [
+    {
+      "name": "strate",
+      "url": "https://github.com/Crawford-Young/strate",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-11-30T15:52:53Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "component-library",
+      "url": "https://github.com/Crawford-Young/component-library",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T22:37:07Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "claude-config",
+      "url": "https://github.com/Crawford-Young/claude-config",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T23:03:51Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "dog-eat-dog",
+      "url": "https://github.com/Crawford-Young/dog-eat-dog",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T22:17:02Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "what-is-dark",
+      "url": "https://github.com/Crawford-Young/what-is-dark",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T22:14:18Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "metroduel",
+      "url": "https://github.com/Crawford-Young/metroduel",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-11-16T16:06:16Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "creator-coach",
+      "url": "https://github.com/Crawford-Young/creator-coach",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T22:46:55Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "carsickyak-site",
+      "url": "https://github.com/Crawford-Young/carsickyak-site",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T22:53:17Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "InstrumentTuner",
+      "url": "https://github.com/Crawford-Young/InstrumentTuner",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T22:44:11Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "portfolio-website",
+      "url": "https://github.com/Crawford-Young/portfolio-website",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T22:58:56Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "scheduling-advisor",
+      "url": "https://github.com/Crawford-Young/scheduling-advisor",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-12-02T23:08:27Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "edge-deck",
+      "url": "https://github.com/Crawford-Young/edge-deck",
+      "homepageUrl": null,
+      "description": null,
+      "isArchived": false,
+      "pushedAt": "2026-11-20T16:21:05Z",
+      "languages": {
+        "edges": []
+      }
+    },
+    {
+      "name": "Crawford-Young",
+      "url": "https://github.com/Crawford-Young/Crawford-Young",
+      "homepageUrl": null,
+      "description": "Config files for my GitHub profile.",
+      "isArchived": false,
+      "pushedAt": "2026-12-02T01:34:38Z",
+      "languages": {
+        "edges": []
+      }
+    }
+  ]
+}

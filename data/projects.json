@@ -1,0 +1,101 @@
+{
+  "scheduling-advisor": {
+    "name": "Cybond",
+    "description": "Week-planning calendar with an AI assistant",
+    "homepage": "https://cybond.crawfordyoung.dev",
+    "stack": [
+      "Next.js",
+      "Postgres",
+      "Drizzle"
+    ]
+  },
+  "strate": {
+    "description": "Desktop app for watching Claude Code agents work live (read-only)",
+    "stack": [
+      "Rust",
+      "Tauri",
+      "TypeScript"
+    ]
+  },
+  "edge-deck": {
+    "description": "Fullscreen touch app for a 2560×720 display",
+    "stack": [
+      "Tauri v2",
+      "React",
+      "TypeScript"
+    ]
+  },
+  "component-library": {
+    "name": "@crawfordyoung/ui",
+    "description": "React component library",
+    "homepage": "https://ui.crawfordyoung.dev",
+    "stack": [
+      "Radix UI",
+      "Tailwind CSS",
+      "CVA"
+    ]
+  },
+  "claude-config": {
+    "description": "Personal Claude Code harness: skills, hooks, agent orchestration",
+    "stack": [
+      "Node.js"
+    ]
+  },
+  "dog-eat-dog": {
+    "name": "Dog Eat Dog",
+    "description": "Cozy office game — a chibi dog climbs the corporate ladder",
+    "stack": [
+      "Godot 4",
+      "GDScript"
+    ]
+  },
+  "what-is-dark": {
+    "name": "What Is Dark",
+    "description": "First-person parkour with Source-style movement",
+    "stack": [
+      "Godot 4",
+      "GDScript"
+    ]
+  },
+  "metroduel": {
+    "name": "MetroDuel",
+    "description": "iOS rhythm-battle game",
+    "stack": [
+      "Expo",
+      "React Native"
+    ]
+  },
+  "creator-coach": {
+    "name": "Creator Coach",
+    "description": "AI creator coaching companion",
+    "homepage": "https://creator-coach.crawfordyoung.dev",
+    "stack": [
+      "Next.js",
+      "MongoDB"
+    ]
+  },
+  "carsickyak-site": {
+    "name": "CarsickYak site",
+    "description": "CarsickYak hub: live Twitch status, YouTube feeds",
+    "homepage": "https://carsickyak.crawfordyoung.dev",
+    "stack": [
+      "Next.js"
+    ]
+  },
+  "InstrumentTuner": {
+    "name": "Instrument Tuner",
+    "description": "Browser chromatic tuner, metronome and tempo duel",
+    "homepage": "https://music.crawfordyoung.dev",
+    "stack": [
+      "Next.js"
+    ]
+  },
+  "portfolio-website": {
+    "name": "Portfolio Website",
+    "description": "Personal portfolio at crawfordyoung.dev",
+    "homepage": "https://crawfordyoung.dev",
+    "stack": [
+      "Next.js"
+    ]
+  }
+}
