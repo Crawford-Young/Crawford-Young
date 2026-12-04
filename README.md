@@ -75,18 +75,18 @@
 <!-- projects:current -->
 | Project | What | Stack |
 |---|---|---|
-| [Cybond](https://github.com/Crawford-Young/scheduling-advisor) · [live](https://cybond.crawfordyoung.dev) | Week-planning calendar with an AI assistant | Next.js · Postgres · Drizzle |
+| [claude-config](https://github.com/Crawford-Young/claude-config) | Personal Claude Code harness: skills, hooks, agent orchestration | Node.js |
+| [edge-deck](https://github.com/Crawford-Young/edge-deck) | Fullscreen touch app for a 2560×720 display | Tauri v2 · React · TypeScript |
+| [MetroDuel](https://github.com/Crawford-Young/metroduel) | iOS rhythm-battle game | Expo · React Native |
 | [@crawfordyoung/ui](https://github.com/Crawford-Young/component-library) · [live](https://ui.crawfordyoung.dev) | React component library | Radix UI · Tailwind CSS · CVA |
+| [Instrument Tuner](https://github.com/Crawford-Young/InstrumentTuner) · [live](https://music.crawfordyoung.dev) | Browser chromatic tuner, metronome and tempo duel | Next.js |
 | [Creator Coach](https://github.com/Crawford-Young/creator-coach) · [live](https://creator-coach.crawfordyoung.dev) | AI creator coaching companion | Next.js · MongoDB |
 | [CarsickYak site](https://github.com/Crawford-Young/carsickyak-site) · [live](https://carsickyak.crawfordyoung.dev) | CarsickYak hub: live Twitch status, YouTube feeds | Next.js |
+| [strate](https://github.com/Crawford-Young/strate) | Desktop app for watching Claude Code agents work live (read-only) | Rust · Tauri · TypeScript |
 | [Portfolio Website](https://github.com/Crawford-Young/portfolio-website) · [live](https://crawfordyoung.dev) | Personal portfolio at crawfordyoung.dev | Next.js |
-| [MetroDuel](https://github.com/Crawford-Young/metroduel) | iOS rhythm-battle game | Expo · React Native |
-| [claude-config](https://github.com/Crawford-Young/claude-config) | Personal Claude Code harness: skills, hooks, agent orchestration | Node.js |
-| [Instrument Tuner](https://github.com/Crawford-Young/InstrumentTuner) · [live](https://music.crawfordyoung.dev) | Browser chromatic tuner, metronome and tempo duel | Next.js |
+| [Cybond](https://github.com/Crawford-Young/scheduling-advisor) · [live](https://cybond.crawfordyoung.dev) | Week-planning calendar with an AI assistant | Next.js · Postgres · Drizzle |
 | [What Is Dark](https://github.com/Crawford-Young/what-is-dark) | First-person parkour with Source-style movement | Godot 4 · GDScript |
 | [Dog Eat Dog](https://github.com/Crawford-Young/dog-eat-dog) | Cozy office game — a chibi dog climbs the corporate ladder | Godot 4 · GDScript |
-| [edge-deck](https://github.com/Crawford-Young/edge-deck) | Fullscreen touch app for a 2560×720 display | Tauri v2 · React · TypeScript |
-| [strate](https://github.com/Crawford-Young/strate) | Desktop app for watching Claude Code agents work live (read-only) | Rust · Tauri · TypeScript |
 | [flatline](https://github.com/Crawford-Young/flatline) | Third-person cell shooter: defend a dying human body | — |
 | [notion-clone](https://github.com/Crawford-Young/notion-clone) | — | TypeScript · C# · PLpgSQL |
 <!-- /projects:current -->
