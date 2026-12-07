@@ -77,8 +77,9 @@
 |---|---|---|
 | [Cybond](https://github.com/Crawford-Young/scheduling-advisor) · [live](https://cybond.crawfordyoung.dev) | Week-planning calendar with an AI assistant | Next.js · Postgres · Drizzle |
 | [@crawfordyoung/ui](https://github.com/Crawford-Young/component-library) · [live](https://ui.crawfordyoung.dev) | React component library | Radix UI · Tailwind CSS · CVA |
-| [strate](https://github.com/Crawford-Young/strate) | Desktop app for watching Claude Code agents work live (read-only) | Rust · Tauri · TypeScript |
 | [edge-deck](https://github.com/Crawford-Young/edge-deck) | Fullscreen touch app for a 2560×720 display | Tauri v2 · React · TypeScript |
+| [Dog Eat Dog](https://github.com/Crawford-Young/dog-eat-dog) | Cozy office game — a chibi dog climbs the corporate ladder | Godot 4 · GDScript |
+| [strate](https://github.com/Crawford-Young/strate) | Desktop app for watching Claude Code agents work live (read-only) | Rust · Tauri · TypeScript |
 | [claude-config](https://github.com/Crawford-Young/claude-config) | Personal Claude Code harness: skills, hooks, agent orchestration | Node.js |
 | [Portfolio Website](https://github.com/Crawford-Young/portfolio-website) · [live](https://crawfordyoung.dev) | Personal portfolio at crawfordyoung.dev | Next.js |
 | [MetroDuel](https://github.com/Crawford-Young/metroduel) | iOS rhythm-battle game | Expo · React Native |
@@ -86,7 +87,6 @@
 | [Creator Coach](https://github.com/Crawford-Young/creator-coach) · [live](https://creator-coach.crawfordyoung.dev) | AI creator coaching companion | Next.js · MongoDB |
 | [CarsickYak site](https://github.com/Crawford-Young/carsickyak-site) · [live](https://carsickyak.crawfordyoung.dev) | CarsickYak hub: live Twitch status, YouTube feeds | Next.js |
 | [What Is Dark](https://github.com/Crawford-Young/what-is-dark) | First-person parkour with Source-style movement | Godot 4 · GDScript |
-| [Dog Eat Dog](https://github.com/Crawford-Young/dog-eat-dog) | Cozy office game — a chibi dog climbs the corporate ladder | Godot 4 · GDScript |
 | [flatline](https://github.com/Crawford-Young/flatline) | Third-person cell shooter: defend a dying human body | — |
 | [notion-clone](https://github.com/Crawford-Young/notion-clone) | — | TypeScript · C# · PLpgSQL |
 <!-- /projects:current -->
