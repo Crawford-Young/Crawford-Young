@@ -75,8 +75,8 @@
 <!-- projects:current -->
 | Project | What | Stack |
 |---|---|---|
-| [Cybond](https://github.com/Crawford-Young/scheduling-advisor) · [live](https://cybond.crawfordyoung.dev) | Week-planning calendar with an AI assistant | Next.js · Postgres · Drizzle |
 | [@crawfordyoung/ui](https://github.com/Crawford-Young/component-library) · [live](https://ui.crawfordyoung.dev) | React component library | Radix UI · Tailwind CSS · CVA |
+| [Cybond](https://github.com/Crawford-Young/scheduling-advisor) · [live](https://cybond.crawfordyoung.dev) | Week-planning calendar with an AI assistant | Next.js · Postgres · Drizzle |
 | [claude-config](https://github.com/Crawford-Young/claude-config) | Personal Claude Code harness: skills, hooks, agent orchestration | Node.js |
 | [CarsickYak site](https://github.com/Crawford-Young/carsickyak-site) · [live](https://carsickyak.crawfordyoung.dev) | CarsickYak hub: live Twitch status, YouTube feeds | Next.js |
 | [Creator Coach](https://github.com/Crawford-Young/creator-coach) · [live](https://creator-coach.crawfordyoung.dev) | AI creator coaching companion | Next.js · MongoDB |
