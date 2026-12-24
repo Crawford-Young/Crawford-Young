@@ -4,29 +4,29 @@
   <clipPath id="lang-bar"><rect x="24" y="52" width="327" height="8" rx="4"/></clipPath>
   <rect x="24" y="52" width="327" height="8" rx="4" fill="#27272a"/>
   <g clip-path="url(#lang-bar)">
-    <rect x="24.0" y="52" width="219.9" height="8" fill="#3178c6"/>
-    <rect x="243.9" y="52" width="42.5" height="8" fill="#355570"/>
-    <rect x="286.4" y="52" width="24.6" height="8" fill="#dea584"/>
-    <rect x="311.0" y="52" width="22.4" height="8" fill="#f1e05a"/>
-    <rect x="333.5" y="52" width="14.2" height="8" fill="#00A2FF"/>
-    <rect x="347.7" y="52" width="3.3" height="8" fill="#7355dd"/>
+    <rect x="24.0" y="52" width="228.9" height="8" fill="#3178c6"/>
+    <rect x="252.9" y="52" width="38.3" height="8" fill="#355570"/>
+    <rect x="291.2" y="52" width="22.9" height="8" fill="#dea584"/>
+    <rect x="314.1" y="52" width="20.2" height="8" fill="#f1e05a"/>
+    <rect x="334.3" y="52" width="13.8" height="8" fill="#00A2FF"/>
+    <rect x="348.1" y="52" width="2.9" height="8" fill="#7355dd"/>
   </g>
   <circle cx="29" cy="88" r="5" fill="#3178c6"/>
   <text x="40" y="92" fill="#fafafa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">TypeScript</text>
-  <text x="178.5" y="92" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">67.3%</text>
+  <text x="178.5" y="92" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">70.0%</text>
   <circle cx="29" cy="120" r="5" fill="#355570"/>
   <text x="40" y="124" fill="#fafafa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">GDScript</text>
-  <text x="178.5" y="124" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">13.0%</text>
+  <text x="178.5" y="124" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">11.7%</text>
   <circle cx="29" cy="152" r="5" fill="#dea584"/>
   <text x="40" y="156" fill="#fafafa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">Rust</text>
-  <text x="178.5" y="156" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">7.5%</text>
+  <text x="178.5" y="156" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">7.0%</text>
   <circle cx="201.5" cy="88" r="5" fill="#f1e05a"/>
   <text x="212.5" y="92" fill="#fafafa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">JavaScript</text>
-  <text x="351" y="92" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">6.9%</text>
+  <text x="351" y="92" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">6.2%</text>
   <circle cx="201.5" cy="120" r="5" fill="#00A2FF"/>
   <text x="212.5" y="124" fill="#fafafa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">Luau</text>
-  <text x="351" y="124" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">4.4%</text>
+  <text x="351" y="124" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">4.2%</text>
   <circle cx="201.5" cy="152" r="5" fill="#7355dd"/>
   <text x="212.5" y="156" fill="#fafafa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">C#</text>
-  <text x="351" y="156" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">1.0%</text>
+  <text x="351" y="156" text-anchor="end" fill="#a1a1aa" font-family="-apple-system, 'Segoe UI', system-ui, sans-serif" font-size="13">0.9%</text>
 </svg>
